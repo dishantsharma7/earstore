@@ -1,0 +1,49 @@
+:root {
+  --font-display: 'Instrument Serif', Georgia, serif;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-headline: 'Outfit', sans-serif;
+  --bg: #f7f5f1;
+  --ink: #161616;
+  --muted: rgba(22, 22, 22, 0.45);
+  --hold-bg: #ece8e1;
+  --glow-color: rgba(22, 22, 22, 0.15);
+  --glow-color-strong: rgba(22, 22, 22, 0.35);
+}
+
+html.dark {
+  --bg: #111111;
+  --ink: #f7f5f1;
+  --muted: rgba(247, 245, 241, 0.45);
+  --hold-bg: #1c1c1c;
+  --glow-color: rgba(255, 255, 255, 0.12);
+  --glow-color-strong: rgba(255, 255, 255, 0.25);
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+html {
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  text-align: initial;
+  border: 0;
+  min-height: 100svh;
+  display: block;
+}
