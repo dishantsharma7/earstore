@@ -45,7 +45,6 @@ export default function HoldRevealSection() {
         gsap.set('.reveal-headline', { opacity: 0, scale: 0.96 })
         gsap.set('.hold-half-left', { xPercent: 0 })
         gsap.set('.hold-half-right', { xPercent: 0 })
-        gsap.set('.hold-split', { opacity: 1 })
 
         const tl = gsap.timeline({
           defaults: { ease: 'none' },
@@ -89,7 +88,6 @@ export default function HoldRevealSection() {
             },
             1.35,
           )
-          .to('.hold-split', { opacity: 0, duration: 0.35 }, 1.35)
           .to(
             card,
             {
@@ -157,10 +155,6 @@ export default function HoldRevealSection() {
         </div>
       </div>
 
-      <div className="hold-split">
-        <span>Prev</span>
-        <span>Next</span>
-      </div>
 
       <article className="hold-card">
         <img
