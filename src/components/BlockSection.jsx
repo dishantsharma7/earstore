@@ -19,7 +19,7 @@ export default function BlockSection() {
 
       cards.forEach((card, i) => {
         gsap.set(card, {
-          yPercent: i === 0 ? 0 : 130,
+          yPercent: i === 0 ? 0 : 140,
           rotationX: i === 0 ? 0 : 18,
           z: i === 0 ? 40 : 0,
           scale: 1,
@@ -32,10 +32,10 @@ export default function BlockSection() {
         scrollTrigger: {
           trigger: section,
           start: 'top top',
-          end: `+=${160 + (n - 1) * 130}%`,
+          end: `+=${160 + (n - 1) * 140}%`,
           pin: true,
           scrub: 1,
-          anticipatePin: 1,
+          invalidateOnRefresh: true,
         },
       })
 
@@ -49,9 +49,9 @@ export default function BlockSection() {
         tl.to(
           cards[i - 1],
           {
-            yPercent: -130,
+            yPercent: -140,
             rotationX: -18,
-            z: -80,
+            z: -160,
             duration: 1,
           },
           at,

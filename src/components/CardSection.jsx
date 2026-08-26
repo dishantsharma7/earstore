@@ -27,7 +27,7 @@ export default function CardSection() {
         },
         (context) => {
           const { isDesktop } = context.conditions
-          const radius = isDesktop ? 430 : 210
+          const radius = isDesktop ? 430 : 360
 
           gsap.set(ring, {
             rotationX: 14,
@@ -59,7 +59,7 @@ export default function CardSection() {
               end: `+=${280 + n * 95}%`,
               pin: true,
               scrub: 1,
-              anticipatePin: 1,
+              invalidateOnRefresh: true,
             },
           })
 
@@ -74,8 +74,6 @@ export default function CardSection() {
             },
             0.1,
           )
-
-          tl.set(ring, { rotationY: 0 })
 
           tl.to(
             ring,
@@ -104,7 +102,7 @@ export default function CardSection() {
           tl.to(
             tiles.slice(1),
             {
-              yPercent: 145,
+              yPercent: 160,
               rotationX: 22,
               duration: 0.7,
             },
@@ -117,9 +115,9 @@ export default function CardSection() {
             tl.to(
               tiles[i - 1],
               {
-                yPercent: -145,
+                yPercent: -160,
                 rotationX: -22,
-                z: -80,
+                z: -180,
                 duration: 1,
               },
               at,
